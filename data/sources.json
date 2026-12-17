@@ -1,0 +1,60 @@
+{
+  "datasets": [
+    {
+      "id": "vehicle_age_structure_az",
+      "name": "Age structure of the vehicle fleet",
+      "publisher": "State Statistical Committee of the Republic of Azerbaijan",
+      "url": "https://admin.opendata.az/az/dataset/neqliyyat-vasiteleri-parkinin-yas-strukturu",
+      "downloadUrl": "https://admin.opendata.az/dataset/0905e6de-6743-49ea-910e-0497d41d5928/resource/b9ef569a-efbd-4e2a-9e00-5e03ca7d707d/download/az026.csv",
+      "format": "CSV",
+      "license": "CC0",
+      "geographicScope": "Azerbaijan",
+      "status": "metadata_registered",
+      "dataRole": "contextual_feature_candidate",
+      "parkingOccupancySource": false,
+      "rawDataAvailable": false
+    },
+    {
+      "id": "vehicle_count_1995_2025",
+      "name": "Number of motor vehicles, 1995–2025",
+      "publisher": "State Statistical Committee of the Republic of Azerbaijan",
+      "url": "https://admin.opendata.az/az/dataset/neqliyyat-vasitelerinin-sayi",
+      "downloadUrl": "https://www.azstat.gov.az/AsisOpenDataApi/csv?table_id=DT_BJ_078&lang=az",
+      "format": "CSV",
+      "license": "CC0",
+      "geographicScope": "Azerbaijan",
+      "status": "metadata_registered",
+      "dataRole": "macro_demand_context",
+      "parkingOccupancySource": false,
+      "rawDataAvailable": false
+    },
+    {
+      "id": "bakubus_daily_passenger_trips_2026",
+      "name": "Daily number of passenger trips on BakuBus routes",
+      "publisher": "Bakı Metropoliteni; data provider: K Group (Baku Kart)",
+      "url": "https://admin.opendata.az/az/dataset/bakubus-marsrutlari-uzre-gundelik-sernisin-gedislerinin-sayi-2026",
+      "downloadUrl": "https://admin.opendata.az/dataset/32766a9d-479c-41ff-a660-7b739b4ff034/resource/bbed6c16-79dc-4b3d-a0b6-b0411dcda473/download/bakubus_passenger-2026.csv",
+      "format": "CSV",
+      "license": "CC-BY (version not specified)",
+      "geographicScope": "Baku",
+      "status": "metadata_registered",
+      "dataRole": "passenger_flow_context",
+      "parkingOccupancySource": false,
+      "rawDataAvailable": false
+    },
+    {
+      "id": "bakubus_stop_coordinates",
+      "name": "Geographical coordinates of BakuBus stops",
+      "publisher": "Bakı Metropoliteni; stops operated by BakuBus",
+      "url": "https://admin.opendata.az/az/dataset/bakubus-mmc-ye-mexsus-avtobus-marsrutlari-uzre-dayanacaqlarin-cografi-koordinatlari",
+      "downloadUrl": "https://admin.opendata.az/dataset/4e303bfc-c564-4a90-8233-59347494acb1/resource/d4a08018-bda7-4b8c-840e-4250d05f5806/download/dayanacaqlar.csv",
+      "format": "CSV",
+      "license": "Unspecified by source metadata; verify before reuse",
+      "geographicScope": "Baku",
+      "status": "metadata_registered",
+      "dataRole": "spatial_infrastructure_reference",
+      "parkingOccupancySource": false,
+      "rawDataAvailable": false
+    }
+  ]
+}
